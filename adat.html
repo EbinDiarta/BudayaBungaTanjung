@@ -70,13 +70,14 @@
             @apply  h-60 sm:h-90 w-50 sm:w-80 p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2; 
         }
 
-        .budaya-text{
-            @apply text-xs sm:text-2xl text-center text-[#344E41] font-['Lora'] pt-2;
+        .budaya-text {
+            @apply text-xs sm:text-2xl text-center text-gray-950 font-['Lora'] pt-2;
         }
 
-        .show-hide{
-            @apply bg-transparent text-[#344E41] font-bold py-2 px-4 rounded-lg hover:text-[#263B32] transition duration-300 ease-in-out ;
+        .show-hide {
+            @apply text-[#ffffff] bg-[#028ec5] font-['cinzel'] py-2 hover:bg-[#04678b]  px-10 rounded-lg hover:text-gray-950 transition duration-300 ease-in-out;
         }
+
         .hide{
             @apply bg-red-700 text-amber-200 font-bold py-2 text-center px-4 rounded-lg hover:bg-gray-300 transition duration-300 ease-in-out;
         }
@@ -193,50 +194,62 @@
 
     <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-4 justify-items-center mt-10 sm:mb-10 ml-2 mr-2"
         id="adat&tradisi">
-        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] "
+
+        <div class="h-fit w-fit bg-[url(https://cdn.phototourl.com/anon/2026-11-25-c83e50bb-52e2-40da-966e-f94b20f0439a.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">        
+            <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2  bg-[#ffffff]/50 backdrop-blur-[3px] "
             id="adatt" style="display: block;">
             <img src="https://cdn.phototourl.com/anon/2026-11-25-c83e50bb-52e2-40da-966e-f94b20f0439a.jpg"
                 class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5 crl ">
             <p class="budaya-text">Ziarah Bersama</p>
             <button onclick="Lihat1()" class="show-hide w-full text-center">Detail</button>
         </div>
+        </div>
 
-        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] "
+        <div class="h-fit w-fit bg-[url(https://plain-apac-prod-public.komododecks.com/202611/09/j27xKOE9ZwzR0A8pXvIW/image.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">        
+        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal  bg-[#ffffff]/50 backdrop-blur-[3px]  "
             id="tale" style="display: block;">
             <img src="https://plain-apac-prod-public.komododecks.com/202611/09/j27xKOE9ZwzR0A8pXvIW/image.jpg"
                 class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5 crl ">
             <p class="budaya-text">Tale Haji</p>
             <button onclick="Lihat2()" class="show-hide w-full text-center">Detail</button>
         </div>
-        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] "
+        </div>
+        <div class="h-fit w-fit bg-[url(https://cdn.phototourl.com/member/2026-11-09-9054b951-3e3a-46cc-94ea-10b1c7908197.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">        
+        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2  bg-[#ffffff]/50 backdrop-blur-[3px] "
             id="sike" style="display: block;">
             <img src="https://cdn.phototourl.com/member/2026-11-09-9054b951-3e3a-46cc-94ea-10b1c7908197.jpg"
                 class=" float-none rounded-lg sm:h-55 sm:w-70 h-30 sm:m-5 crl ">
             <p class="budaya-text">Sike Rebana</p>
             <button onclick="Lihat5()" class="show-hide w-full text-center">Detail</button>
         </div>
-        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] "
+        </div>
+        <div class="h-fit w-fit bg-[url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt-3Vn05D5ehZ5fKd5LvY0Dw-zXXmKuJvDK7kgrEvWPejHxwKioAIWaELI6ZqvLR0WzeF3sL4wxzFgRvNNyIa6IOazs3bjKvjlELewyjAgwnyxXNgGKpqhhUPu719JTOhJtPAs5qC_cq5o7bVwkveuMTrqrXxBCdPOgVCBR4z4a2qoZwjt9JUwvzAEEQ/s320/IMG-20230422-WA0009.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">        
+        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal  bg-[#ffffff]/50 backdrop-blur-[3px] "
             id="ratib" style="display: block;">
             <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt-3Vn05D5ehZ5fKd5LvY0Dw-zXXmKuJvDK7kgrEvWPejHxwKioAIWaELI6ZqvLR0WzeF3sL4wxzFgRvNNyIa6IOazs3bjKvjlELewyjAgwnyxXNgGKpqhhUPu719JTOhJtPAs5qC_cq5o7bVwkveuMTrqrXxBCdPOgVCBR4z4a2qoZwjt9JUwvzAEEQ/s320/IMG-20230422-WA0009.jpg"
                 class=" float-none rounded-lg sm:h-55 sm:w-70 h-30 sm:m-5 crl ">
             <p class="budaya-text">Ratib Saman</p>
             <button onclick="Lihat3()" class="show-hide w-full text-center">Detail</button>
         </div>
-        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] "
+        </div>
+        <div class="h-fit w-fit bg-[url(https://cdn.phototourl.com/member/2026-11-09-f04722e8-4508-445e-959e-e024be5f11d2.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg"> 
+        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal  bg-[#ffffff]/50 backdrop-blur-[3px] "
             id="peno" style="display: block;">
             <img src="https://cdn.phototourl.com/member/2026-11-09-f04722e8-4508-445e-959e-e024be5f11d2.jpg"
                 class=" float-none rounded-lg sm:h-55 sm:w-70 h-30 sm:m-5 crl ">
             <p class="budaya-text">Kenduri Adat</p>
             <button onclick="Lihat4()" class="show-hide w-full text-center">Detail</button>
         </div>
-        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] "
+        </div>
+        <div class="h-fit w-fit bg-[url(https://cdn.phototourl.com/member/2026-11-12-abbe3ba9-7f5e-41d6-83a1-831eb5baf072.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg"> 
+        <div class="h-55 h-fit w-40 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal  bg-[#ffffff]/50 backdrop-blur-[3px]"
             id="kmtan" style="display: block;">
             <img src="https://cdn.phototourl.com/member/2026-11-12-abbe3ba9-7f5e-41d6-83a1-831eb5baf072.jpg"
                 class=" float-none rounded-lg sm:h-55 sm:w-70 h-30 sm:m-5 crl ">
             <p class="budaya-text">Kenduri Kematian</p>
             <button onclick="Lihat6()" class="show-hide w-full text-center">Detail</button>
         </div>
-
+        </div>
 
     </div>
 
