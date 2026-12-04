@@ -11,10 +11,6 @@
     <title>Desa Bunga Tanjung</title>
     <style type="text/tailwindcss">
 
-        body{
-            background-color: rgb(255, 235, 211);
-        }
-
         .reveal {
             opacity: 0;
             transform: translateY(50px);
@@ -74,13 +70,14 @@
             @apply  h-60 sm:h-90 w-50 sm:w-80 p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2; 
         }
 
-        .budaya-text{
-            @apply text-base sm:text-2xl text-center text-white font-['Lora'] pt-2;
+        .budaya-text {
+            @apply text-xs sm:text-2xl text-center text-[#ffffff] font-['Lora'] pt-2;
         }
 
-        .show-hide{
-            @apply bg-transparent text-emerald-400 font-bold py-2 px-4 rounded-lg hover:text-emerald-200 transition duration-300 ease-in-out;
+        .show-hide {
+            @apply text-[#ffffff] bg-[#028ec5] font-['cinzel'] py-2 hover:bg-[#04678b]  px-15 rounded-lg hover:text-gray-950 transition duration-300 ease-in-out;
         }
+
         .hide{
             @apply bg-red-700 text-amber-200 font-bold py-2 text-center px-4 rounded-lg hover:bg-gray-300 transition duration-300 ease-in-out;
         }
@@ -137,6 +134,7 @@
 </head>
 
 <body class="bg-[#F3f4f6]">
+    <main id="lengkap" style="display: block;">
     <audio id="backsound" autoplay>
         <source src="sound.mp3" type="audio/mp3">
     </audio>
@@ -153,8 +151,8 @@
         <div class="bg-black/50 backdrop-blur-md">
             <div
                 class=" sm:gap-2  text-[#FFD700] rounded-lg justify-items-center pl-4 pr-27 sm:pt-25 pt-15 sm:pb-25 pb-15">
-                <p
-                    class="text-2xl sm:w-190 text-center sm:text-5xl font-['Cinzel']  flex flex-col items-center gap-2 revea" id="testt">
+                <p class="text-2xl sm:w-190 text-center sm:text-5xl font-['Cinzel']  flex flex-col items-center gap-2 revea"
+                    id="testt">
                     Kerajinan Anyaman Bambu
                 </p>
                 <div class="css-loader">
@@ -208,67 +206,85 @@
                         generasi
                         ke generasi.
                     </p>
-                    <p class="text-center pt-3 text-base" id="button" style="display: block;">
+                   <p class="text-center pt-3 text-base" id="button" style="display: block;">
 
                         <button onclick="Jelajahi()"
                             class="bg-[#ffffff] text-gray-950 w-auto py-2 px-4 rounded-lg hover:bg-gray-300 shadow-xl transition duration-300 ease-in-out">Selengkapnya</button>
-                    </p>
+                    </p> 
                 </h1>
             </div>
         </div>
-        </div>
-    <div id="anyaman" style="display: none;">
-        <div class="bg-[#EFE3CE]  backdrop-blur-sm  p-5 w-full sm:h-fit rounded-lg shadow-lg shadow-black/30 mt-1 border-2 border-[#C49A45] overflow-hidden">
-            <!-- <div class="w-full sm:basis-150 h-[250px] sm:h-[300px] hover:h-[260px] sm:hover:h-[310px]  shadow-xl">
-            <div class="bg-[url('https://static.tripzilla.id/media/229986/conversions/721f5cd9-95c8-4553-9fb7-db4e28b0c0e3-w768.webp')] bg-cover bg-center w-full h-full rounded-lg">
-            </div> 
-        </div> -->
-            <img src="https://cdn.phototourl.com/member/2026-11-15-27f42117-c5f9-4cbe-ab0c-bbe02690f355.jpg"
-                class="float-left rounded-lg sm:h-60 sm:w-100 mb-5 h-60 w-full sm:m-5 crl sm:mt-8">
-            <h1 class="text-xl font-mono text-violet-200 ">
-                <p class="text-base sm:text-xl font-['Poppins'] text-gray-950 mt-4 reveal text-justify">
-                    Sejarah dan perkembangan anyaman bambu
-                    Kerajinan anyaman bambu di Desa Bunga Tanjung memiliki perjalanan sejarah yang cukup panjang.
-                    Kegiatan
-                    menganyam telah dikenal masyarakat sejak dahulu, terutama dalam pembuatan peralatan tradisional
-                    seperti
-                    jangki dan nyiru. Kerajinan ini kemudian berkembang menjadi usaha kerajinan masyarakat yang lebih
-                    beragam.
-                    Anyaman bambu bukan sekadar kerajinan tangan, melainkan bagian dari pengetahuan dan keterampilan
-                    masyarakat Desa Bunga Tanjung. Dalam proses pembuatannya, para pengrajin membutuhkan ketelitian,
-                    kesabaran, kemampuan mengukur, menghitung, serta menciptakan pola yang teratur.
-                    Keterampilan tersebut juga mengandung unsur pengetahuan matematika, seperti geometri, pola bilangan,
-                    sudut, dan pencerminan.
-                </p>
-            </h1>
-        
-            <!-- <div class="w-full sm:basis-150 h-[250px] sm:h-[300px] hover:h-[260px] sm:hover:h-[310px]  shadow-xl">
-            <div class="bg-[url('https://static.tripzilla.id/media/229986/conversions/721f5cd9-95c8-4553-9fb7-db4e28b0c0e3-w768.webp')] bg-cover bg-center w-full h-full rounded-lg">
-            </div> 
-        </div> -->
-        <hr class="w-full h-[2px] border-0 bg-yellow-600 m-2">
-            <img src="https://cdn.phototourl.com/member/2026-11-10-89de1ba8-83d2-4831-9249-28f2d9f92dd5.jpg"
-                class="float-right rounded-lg sm:h-60 sm:w-100 h-60 w-full sm:m-5 crl mt-5 mb-5 sm:mt-8">
-            <h1 class="text-xl font-mono text-violet-200 ">
-                <p class="text-base sm:text-xl font-['Poppins'] text-gray-950 mt-4 reveal text-justify">
-                    Salah satu perkembangan penting terjadi pada tahun 1995 melalui pendirian Sanggar Anyaman Bambu
-                    Usaha
-                    Setia. Seiring berjalannya waktu, Desa Bunga Tanjung dikenal sebagai salah satu sentra kerajinan
-                    anyaman
-                    bambu di Kabupaten Kerinci. Kerajinan ini tidak hanya menjadi identitas budaya, tetapi juga
-                    berpotensi
-                    menjadi sumber penghasilan bagi masyarakat setempat.
-                    Pelestariannya membutuhkan dukungan masyarakat, khususnya generasi muda, agar
-                    keterampilan menganyam tidak hilang ditelan perkembangan zaman.
-                    Melalui pengenalan budaya, pengembangan produk kerajinan, serta pemanfaatan teknologi digital untuk
-                    memperluas pemasaran, anyaman bambu diharapkan dapat terus dikenal sebagai salah satu identitas dan
-                    kebanggaan masyarakat Desa Bunga Tanjung.
-                </p>
-            </h1>
+    </div>
+    <div class="">
+        <h1 class="text-base sm:text-3xl font-serif text-center text-[#344E41] pt-6 crl" id="Budaya">
+
+            Pesona Karya Anyaman Tradisional
+
+        </h1>
+        <div class="sm:grid grid-flow-col justify-items-center sm:mb-10">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3 sm:w-1/2 justify-items-center mt-10 sm:mb-2 ml-2 mr-2"
+                id="adat&tradisi">
+
+                <div
+                    class="h-fit w-fit bg-[url(https://cdn.phototourl.com/anon/2026-12-04-a43cc744-db54-4db7-900d-943889626f5c.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">
+                    <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 bg-black/50 backdrop-blur-[3px]"
+                        id="lema" style="display: block;">
+                        <img src="https://cdn.phototourl.com/anon/2026-12-04-a43cc744-db54-4db7-900d-943889626f5c.jpg"
+                            class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
+                        <p class="budaya-text">Kipas Anyaman</p>
+                    </div>
+                </div>
+                <div
+                    class="h-fit w-fit bg-[url(https://cdn.phototourl.com/anon/2026-12-04-393ae7d9-c118-49f5-a388-c235216c94e7.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">
+                    <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2  bg-black/50 backdrop-blur-[3px]"
+                        id="nasi" style="display: block;">
+                        <img src="https://cdn.phototourl.com/anon/2026-12-04-393ae7d9-c118-49f5-a388-c235216c94e7.jpg"
+                            class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
+                        <p class="budaya-text">Tas Anyaman</p>
+                    </div>
+                </div>
+                <div
+                    class="h-fit w-fit bg-[url(https://cdn.phototourl.com/anon/2026-12-04-b7562bf9-4826-4d1f-a54c-82773384e93f.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">
+                    <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 bg-black/50 backdrop-blur-[3px]"
+                        id="onde" style="display: block;">
+                        <img src="https://cdn.phototourl.com/anon/2026-12-04-b7562bf9-4826-4d1f-a54c-82773384e93f.jpg"
+                            class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
+                        <p class="budaya-text">Tempat Aqua</p>
+                    </div>
+                </div>
+                <div
+                    class="h-fit w-fit bg-[url(https://cdn.phototourl.com/anon/2026-11-27-c87aa941-e1bf-4820-bfb9-70a709a7dc59.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">
+                    <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 bg-black/50 backdrop-blur-[3px]"
+                        id="agar" style="display: block;">
+                        <img src="https://cdn.phototourl.com/anon/2026-11-27-c87aa941-e1bf-4820-bfb9-70a709a7dc59.jpg"
+                            class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
+                        <p class="budaya-text">Tikar Anyaman</p>
+                    </div>
+                </div>
+                <div
+                    class="h-fit w-fit bg-[url(https://cdn.phototourl.com/member/2026-11-10-7d601907-d93e-463f-9e0f-e9f8744a4e68.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">
+                    <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 bg-black/50 backdrop-blur-[3px]"
+                        id="agar" style="display: block;">
+                        <img src="https://cdn.phototourl.com/member/2026-11-10-7d601907-d93e-463f-9e0f-e9f8744a4e68.jpg"
+                            class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
+                        <p class="budaya-text">Tudung Saji</p>
+                    </div>
+                </div>
+                <div
+                    class="h-fit w-fit bg-[url(https://cdn.phototourl.com/member/2026-11-10-89de1ba8-83d2-4831-9249-28f2d9f92dd5.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg">
+                    <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 bg-black/50 backdrop-blur-[3px]"
+                        id="agar" style="display: block;">
+                        <img src="https://cdn.phototourl.com/member/2026-11-10-89de1ba8-83d2-4831-9249-28f2d9f92dd5.jpg"
+                            class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
+                        <p class="budaya-text">Kotak Tisu </p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
-    <footer class="bg-[#292929] p-5 w-full shadow-amber-400 shadow-sm bottom-0 rounded-t-lg text-center mt-2"
-        id="kami">
+    
+    <footer class="bg-[#292929] p-5 w-full shadow-amber-400 shadow-sm bottom-0 rounded-t-lg text-center mt-2" id="kami">
 
         <span class="text-base sm:text-2xl font-mono text-[#F5E6B3]">
             Budaya Desa Bunga Tanjung
@@ -293,12 +309,74 @@
         </p>
 
     </footer>
+
+    </main>
+    <div id="anyaman" style="display: none;">
+        <div
+            class="bg-[#EFE3CE]  backdrop-blur-sm  p-5 w-full sm:h-fit rounded-lg shadow-lg shadow-black/30 mt-1 border-2 border-[#C49A45] overflow-hidden">
+            <!-- <div class="w-full sm:basis-150 h-[250px] sm:h-[300px] hover:h-[260px] sm:hover:h-[310px]  shadow-xl">
+            <div class="bg-[url('https://static.tripzilla.id/media/229986/conversions/721f5cd9-95c8-4553-9fb7-db4e28b0c0e3-w768.webp')] bg-cover bg-center w-full h-full rounded-lg">
+            </div> 
+        </div> -->
+            <img src="https://cdn.phototourl.com/member/2026-11-15-27f42117-c5f9-4cbe-ab0c-bbe02690f355.jpg"
+                class="float-left rounded-lg sm:h-60 sm:w-100 mb-5 h-60 w-full sm:m-5 crl sm:mt-8">
+            <h1 class="text-xl font-mono text-violet-200 ">
+                <p class="text-base sm:text-xl font-['Poppins'] text-gray-950 mt-4 reveal text-justify">
+                    Sejarah dan perkembangan anyaman bambu
+                    Kerajinan anyaman bambu di Desa Bunga Tanjung memiliki perjalanan sejarah yang cukup panjang.
+                    Kegiatan
+                    menganyam telah dikenal masyarakat sejak dahulu, terutama dalam pembuatan peralatan tradisional
+                    seperti
+                    jangki dan nyiru. Kerajinan ini kemudian berkembang menjadi usaha kerajinan masyarakat yang lebih
+                    beragam.
+                    Anyaman bambu bukan sekadar kerajinan tangan, melainkan bagian dari pengetahuan dan keterampilan
+                    masyarakat Desa Bunga Tanjung. Dalam proses pembuatannya, para pengrajin membutuhkan ketelitian,
+                    kesabaran, kemampuan mengukur, menghitung, serta menciptakan pola yang teratur.
+                    Keterampilan tersebut juga mengandung unsur pengetahuan matematika, seperti geometri, pola bilangan,
+                    sudut, dan pencerminan.
+                </p>
+            </h1>
+
+            <!-- <div class="w-full sm:basis-150 h-[250px] sm:h-[300px] hover:h-[260px] sm:hover:h-[310px]  shadow-xl">
+            <div class="bg-[url('https://static.tripzilla.id/media/229986/conversions/721f5cd9-95c8-4553-9fb7-db4e28b0c0e3-w768.webp')] bg-cover bg-center w-full h-full rounded-lg">
+            </div> 
+        </div> -->
+            <hr class="w-full h-[2px] border-0 bg-yellow-600 m-2">
+            <img src="https://cdn.phototourl.com/member/2026-11-10-89de1ba8-83d2-4831-9249-28f2d9f92dd5.jpg"
+                class="float-right rounded-lg sm:h-60 sm:w-100 h-60 w-full sm:m-5 crl mt-5 mb-5 sm:mt-8">
+            <h1 class="text-xl font-mono text-violet-200 ">
+                <p class="text-base sm:text-xl font-['Poppins'] text-gray-950 mt-4 reveal text-justify">
+                    Salah satu perkembangan penting terjadi pada tahun 1995 melalui pendirian Sanggar Anyaman Bambu
+                    Usaha
+                    Setia. Seiring berjalannya waktu, Desa Bunga Tanjung dikenal sebagai salah satu sentra kerajinan
+                    anyaman
+                    bambu di Kabupaten Kerinci. Kerajinan ini tidak hanya menjadi identitas budaya, tetapi juga
+                    berpotensi
+                    menjadi sumber penghasilan bagi masyarakat setempat.
+                    Pelestariannya membutuhkan dukungan masyarakat, khususnya generasi muda, agar
+                    keterampilan menganyam tidak hilang ditelan perkembangan zaman.
+                    Melalui pengenalan budaya, pengembangan produk kerajinan, serta pemanfaatan teknologi digital untuk
+                    memperluas pemasaran, anyaman bambu diharapkan dapat terus dikenal sebagai salah satu identitas dan
+                    kebanggaan masyarakat Desa Bunga Tanjung.
+                </p>
+            </h1>
+             <p class="text-center pt-3 text-base" id="button" style="display: block;">
+
+                        <button onclick="Tutup()"
+                            class="bg-[#dee979be] text-gray-950 w-auto py-2 px-4 rounded-lg hover:bg-gray-300 shadow-xl transition duration-300 ease-in-out">Tutup</button>
+                    </p> 
+        </div>
+    </div>
 </body>
 <script>
 
     function Jelajahi() {
-        document.getElementById("button").style.display = "none";
+        document.getElementById("lengkap").style.display = "none";
         document.getElementById("anyaman").style.display = "block";
+    }
+    function Tutup() {
+        document.getElementById("lengkap").style.display = "block";
+        document.getElementById("anyaman").style.display = "none";
     }
 
     function LihatDetail(id) {
