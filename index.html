@@ -68,15 +68,15 @@
         }
 
         .grip-adat {
-            @apply w-full max-w-80 min-w-0 h-60 sm:h-90 p-5 shadow-sm rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2;
+            @apply sm:w-80 p-5 shadow-sm rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2;
         }
 
         .budaya-text {
-            @apply text-base sm:text-2xl text-center text-[#1F2937] font-['Lora'] pt-2;
+            @apply text-xs sm:text-2xl text-center text-[#ffffff] font-['Lora'] pt-2;
         }
 
         .show-hide {
-            @apply bg-transparent text-[#6B7280] font-bold py-2 px-4 rounded-lg hover:text-gray-950 transition duration-300 ease-in-out;
+            @apply text-[#ffffff] bg-[#028ec5] font-['cinzel'] py-2 hover:bg-[#04678b]  px-15 rounded-lg hover:text-gray-950 transition duration-300 ease-in-out;
         }
 
         .hide {
@@ -139,32 +139,7 @@
             overflow-x: hidden;
         }
 
-        @media (max-width: 639px) {
-            .reveal,
-            .revea,
-            .scrl,
-            .bdy {
-                transform: translateY(25px);
-            }
-
-            .reveal.active,
-            .revea.active,
-            .scrl.active,
-            .bdy.active {
-                transform: translateY(0);
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .reveal,
-            .revea,
-            .scrl,
-            .crl,
-            .bdy {
-                transition: none;
-                transform: none;
-            }
-        }
+        
     </style>
 </head>
 
@@ -286,7 +261,6 @@
 
     </section>
 
-    <!-- PROFIL DESA -->
     <section class="bg-[#F3F4F6] p-5 w-full h-fit" id="profil-desa">
 
         <h1 class="text-3xl sm:text-5xl text-[#344E41] font-['Playfair_Display'] text-center pt-6 crl">
@@ -311,8 +285,6 @@
         </h3>
 
     </section>
-
-    <!-- ADAT DAN BUDAYA -->
     <section class="w-full h-fit bg-[url(https://cdn.phototourl.com/anon/2026-11-28-af57354c-49aa-4631-86d4-4a20a083b3b7.png)] bg-cover bg-center bg-no-repeat">
 
         <div class="w-full h-fit mb-3 content-center pt-10 pb-4 bg-amber-200/20 backdrop-blur-sm">
@@ -327,8 +299,8 @@
             <div class="grid grid-cols-1 sm:grid-cols-2  lg:grid-cols-3 gap-4 sm:gap-6 justify-items-center mt-10 px-5 sm:px-8 lg:px-10"
                 id="adat&tradisi">
 
-                
-                <div class="grip-adat reveal bg-[#FFFFFF]">
+                <div class="h-fit w-fit bg-[url(https://cdn.phototourl.com/anon/2026-11-28-2a446c19-0aa0-47f3-a5c6-aea885df8b48.jpg)] rounded-lg bg-center bg-cover bg-no-repeat reveal">
+                <div class="grip-adat bg-black/50 backdrop-blur-[2px]">
 
                     <div class="bg-[url('https://cdn.phototourl.com/anon/2026-11-28-2a446c19-0aa0-47f3-a5c6-aea885df8b48.jpg')] bg-cover bg-center w-full h-32 sm:h-60 rounded-lg">
                     </div>
@@ -342,8 +314,10 @@
                     </button>
 
                 </div>
-
-                <div class="grip-adat reveal bg-[#FFFFFF]">
+                </div>
+                
+                <div class="h-fit w-fit bg-[url(https://plain-apac-prod-public.komododecks.com/202611/09/M5ts6BUWJBgHSN1qjSVe/image.jpg)] rounded-lg bg-center bg-cover bg-no-repeat reveal">
+                <div class="grip-adat bg-black/50 backdrop-blur-[2px]">
 
                     <div class="bg-[url('https://plain-apac-prod-public.komododecks.com/202611/09/M5ts6BUWJBgHSN1qjSVe/image.jpg')] bg-cover bg-center w-full h-32 sm:h-60 rounded-lg">
                     </div>
@@ -357,9 +331,13 @@
                     </button>
 
                 </div>
-                <div class="grip-adat reveal bg-[#FFFFFF]">
+                </div>
 
-                    <div class="bg-[url('https://plain-apac-prod-public.komododecks.com/202611/09/Cie7gjzL1SJ9jzCaQkOn/image.jpg')] bg-cover bg-center w-full h-32 sm:h-60 rounded-lg">
+
+                <div class="h-fit w-fit bg-[url(https://cdn.phototourl.com/anon/2026-12-04-d6dd1ee1-d19e-4da4-a5d3-506d4e70c03f.jpg)] rounded-lg bg-center bg-cover bg-no-repeat reveal">
+                <div class="grip-adat bg-black/50 backdrop-blur-[2px]">
+
+                    <div class="bg-[url('https://cdn.phototourl.com/anon/2026-12-04-d6dd1ee1-d19e-4da4-a5d3-506d4e70c03f.jpg')] bg-cover bg-bottom w-full h-32 sm:h-60 rounded-lg">
                     </div>
 
                     <p class="budaya-text">
@@ -370,6 +348,7 @@
                         Lihat
                     </button>
 
+                </div>
                 </div>
 
             </div>
