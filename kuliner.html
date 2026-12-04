@@ -67,13 +67,14 @@
             @apply  h-60 sm:h-90 w-50 sm:w-80 p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2; 
         }
 
-        .budaya-text{
-            @apply text-xs sm:text-2xl text-center text-[#344E41] font-['Lora'] pt-2;
+        .budaya-text {
+            @apply text-xs sm:text-2xl text-center text-gray-950 font-['Lora'] pt-2;
         }
 
-        .show-hide{
-            @apply bg-transparent text-[#344E41] font-bold py-2 px-4 rounded-lg hover:text-[#263B32] transition duration-300 ease-in-out ;
+        .show-hide {
+            @apply text-[#ffffff] bg-[#028ec5] font-['cinzel'] py-2 hover:bg-[#04678b]  px-15 rounded-lg hover:text-gray-950 transition duration-300 ease-in-out;
         }
+
         .hide{
             @apply bg-red-700 text-amber-200 font-bold py-2 text-center px-4 rounded-lg hover:bg-gray-300 transition duration-300 ease-in-out;
         }
@@ -224,35 +225,44 @@
         </div>
     </div>
     <div class="sm:grid grid-flow-col justify-items-center sm:mb-10">
-        <div class="grid grid-cols-2 sm:grid-cols-2 gap-2 sm:gap-3 sm:w-1/2 justify-items-center mt-10 sm:mb-2 ml-2 mr-2"
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3 sm:w-1/2 justify-items-center mt-10 sm:mb-2 ml-2 mr-2"
             id="adat&tradisi">
-            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] backdrop-blur-sm"
+            
+            <div class="h-fit w-fit bg-[url(https://cdn.phototourl.com/member/2026-11-12-ba1ce5fd-e437-48c3-a8f3-bb0aa94f7638.jpg)] bg-center bg-cover bg-no-repeat reveal rounded-lg"> 
+            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2  bg-[#ffffff]/50 backdrop-blur-[3px]"
                 id="lema" style="display: block;">
                 <img src="https://cdn.phototourl.com/member/2026-11-12-ba1ce5fd-e437-48c3-a8f3-bb0aa94f7638.jpg"
                     class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
                 <p class="budaya-text">Lemang</p>
                 <button onclick="Lihat1()" class="show-hide w-full text-center">Detail</button>
             </div>
-            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] backdrop-blur-sm"
+            </div>
+            <div class="h-fit w-fit bg-[url(https://rricoid-assets.obs.ap-southeast-4.myhuaweicloud.com/berita/Sungaipenuh/o/1722394928735-605c28174d5c8/k07zw4icyeppwkh.jpeg)] bg-center bg-cover bg-no-repeat reveal rounded-lg"> 
+            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2  bg-[#ffffff]/50 backdrop-blur-[3px]"
                 id="nasi" style="display: block;">
                 <img src="https://rricoid-assets.obs.ap-southeast-4.myhuaweicloud.com/berita/Sungaipenuh/o/1722394928735-605c28174d5c8/k07zw4icyeppwkh.jpeg"
                     class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
                 <p class="budaya-text">Nasi Ibeak</p>
                 <button onclick="Lihat2()" class="show-hide w-full text-center">Detail</button>
             </div>
-            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] backdrop-blur-sm"
+            </div>
+            <div class="h-fit w-fit bg-[url(https://cdn.yummy.co.id/content-images/images/20240215/5fDlLEIy46knHKp3x0KyEoIbQKHn4Df3-31373037393331333738d41d8cd98f00b204e9800998ecf8427e.jpg?x-oss-process=image/resize,w_388,h_388,m_fixed,x-oss-process=image/format,webp)] bg-center bg-cover bg-no-repeat reveal rounded-lg"> 
+            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2  bg-[#ffffff]/50 backdrop-blur-[3px]"
                 id="onde" style="display: block;">
                 <img src="https://cdn.yummy.co.id/content-images/images/20240215/5fDlLEIy46knHKp3x0KyEoIbQKHn4Df3-31373037393331333738d41d8cd98f00b204e9800998ecf8427e.jpg?x-oss-process=image/resize,w_388,h_388,m_fixed,x-oss-process=image/format,webp"
                     class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
                 <p class="budaya-text">Onde Onde</p>
                 <button onclick="Lihat3()" class="show-hide w-full text-center">Detail</button>
             </div>
-            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2 reveal bg-[#ffffff] backdrop-blur-sm"
+            </div>
+            <div class="h-fit w-fit bg-[url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlbQ9ExPU54XkMjVgsBXniLnWxrXeJXLaqnmZeohGNTw&s=10)] bg-center bg-cover bg-no-repeat reveal rounded-lg"> 
+            <div class="h-55 sm:h-auto w-50 sm:w-auto p-5 shadow-md rounded-lg hover:shadow-xl/100 flex flex-col items-center gap-2  bg-[#ffffff]/50 backdrop-blur-[3px]"
                 id="agar" style="display: block;">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlbQ9ExPU54XkMjVgsBXniLnWxrXeJXLaqnmZeohGNTw&s=10"
                     class=" float-none rounded-lg sm:h-55 h-30 w-50 sm:w-70 sm:m-5crl ">
                 <p class="budaya-text">Agar Agar</p>
                 <button onclick="Lihat4()" class="show-hide w-full text-center">Detail</button>
+            </div>
             </div>
         </div>
     </div>
